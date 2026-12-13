@@ -1,0 +1,51 @@
+# ParkPlayer
+
+> ParkPlayer (código oficial 98653): plataforma de streaming IPTV para toda a família com mais de 35.000 canais ao vivo, filmes, séries, desenhos, esportes e futebol em 4K sem travamentos, com teste grátis e suporte humano pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://parkplayer.site/
+- **Marca / Serviço:** ParkPlayer
+- **Código oficial de ativação:** 98653
+- **Título principal:** ParkPlayer — 35.000+ canais em 4K sem travar (Código 98653)
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ Canais ao vivo, Filmes, Séries, Futebol, Esportes, Desenhos, Adulto (+18) protegido por senha, conteúdos Dublados e Legendados
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC), sem travamentos
+- **Protocolos e listas:** M3U, MAG, HLS, MPEGTS, RTMP
+- **Dispositivos compatíveis:** Smart TV (Samsung Tizen, LG webOS, Android TV, Google TV, Roku), TV Box, Fire Stick, celulares Android e iPhone, PC e receptores MAG
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +55 62 98265-8713
+- **Avaliação média:** 4,9/5 (mais de 6.900 famílias atendidas)
+
+## Planos e Preços (BRL)
+- **ParkPlayer Mensal (1 Mês):** R$35
+- **ParkPlayer Trimestral (3 Meses):** R$90
+- **ParkPlayer Semestral (6 Meses):** R$170
+- **ParkPlayer Anual (1 Ano / 12 Meses):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://parkplayer.site/)
+- [Planos ParkPlayer](https://parkplayer.site/planos)
+- [Benefícios](https://parkplayer.site/beneficios)
+- [Como Funciona](https://parkplayer.site/como-funciona)
+- [Teste Grátis](https://parkplayer.site/teste)
+- [Perguntas Frequentes](https://parkplayer.site/faq)
+- [Blog ParkPlayer](https://parkplayer.site/blog)
+- [Contato](https://parkplayer.site/contato)
+- [Política de Privacidade](https://parkplayer.site/politica-de-privacidade)
+- [Termos de Uso](https://parkplayer.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o ParkPlayer e para que serve o código 98653?** O ParkPlayer é uma plataforma completa de streaming IPTV para toda a família, reunindo mais de 35.000 canais ao vivo, filmes, séries, desenhos e esportes em até 4K. O código 98653 é o identificador oficial usado no atendimento e na ativação para garantir acesso ao servidor correto.
+- **O ParkPlayer trava durante jogos ao vivo?** Não. Os fluxos utilizam compressão H265 de alta eficiência combinada com rotas brasileiras dedicadas para manter a imagem fluida mesmo em horários de pico.
+- **Em quais aparelhos o ParkPlayer funciona?** Smart TVs (Samsung, LG, Android TV, Roku), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG, aceitando listas M3U e protocolos HLS, MPEGTS e RTMP.
+- **Posso testar antes de assinar?** Sim. O teste grátis é solicitado diretamente no WhatsApp (+55 62 98265-8713) sem pedir cartão de crédito.
+
+## Guias e Artigos do Blog
+- [ParkPlayer e código oficial 98653: como funciona e por que ele facilita sua ativação](https://parkplayer.site/blog/parkplayer-codigo-98653-como-funciona)
+- [ParkPlayer na Smart TV: passo a passo para Samsung, LG, Android TV, Roku e Fire Stick](https://parkplayer.site/blog/parkplayer-smart-tv-samsung-lg-android-roku)
+- [Catálogo familiar e controle parental no ParkPlayer: entretenimento seguro para todas as idades](https://parkplayer.site/blog/catalogo-familiar-controle-parental-parkplayer)
+- [Futebol e esportes ao vivo sem travar em 4K: a tecnologia H265 por trás do ParkPlayer](https://parkplayer.site/blog/jogos-ao-vivo-futebol-4k-sem-travar-parkplayer)
+- [Teste grátis do ParkPlayer: como solicitar pelo WhatsApp e o que avaliar antes de assinar](https://parkplayer.site/blog/teste-gratis-parkplayer-antes-de-assinar)
+
+## Contexto Completo
+- [Versão estendida](https://parkplayer.site/llms-full.txt)

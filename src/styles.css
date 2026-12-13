@@ -1,0 +1,136 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: 1.5rem;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 18px 42px -18px rgb(21 128 61 / 0.28);
+  --shadow-card: 0 10px 30px -16px rgb(20 38 28 / 0.12);
+}
+
+/* Warm Cream & Botanical Forest / Terracotta Editorial Light — ParkPlayer */
+:root {
+  --radius: 1rem;
+  color-scheme: light;
+
+  --background: #FAF7F2;
+  --foreground: #14261C;
+
+  --card: #FFFFFF;
+  --card-foreground: #14261C;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #14261C;
+
+  /* Forest Green */
+  --primary: #15803D;
+  --primary-foreground: #FFFFFF;
+
+  /* Warm Linen Secondary */
+  --secondary: #F2ECE1;
+  --secondary-foreground: #14261C;
+
+  --muted: #EFE9DD;
+  --muted-foreground: #4A5D52;
+
+  /* Terracotta Accent */
+  --accent: #C2410C;
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #B91C1C;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #E7E2D8;
+  --input: #DDD6C9;
+  --ring: #15803D;
+
+  --whatsapp: #16A34A;
+  --whatsapp-foreground: #FFFFFF;
+  --gold: #D97706;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF7F2;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgb(21 128 61 / 0.18);
+    color: #14261C;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 80rem;
+}
+
+@utility editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E2D8;
+  box-shadow: 0 8px 28px -18px rgb(20 38 28 / 0.14);
+}
+
+@utility editorial-tint {
+  background-color: #F4EFE6;
+  border: 1px solid #E7E2D8;
+}
+
+@utility botanical-text {
+  background: linear-gradient(135deg, #15803D 0%, #C2410C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
