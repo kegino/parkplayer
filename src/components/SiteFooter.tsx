@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-xl object-contain"
+              className="size-9 rounded-xl object-contain transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>ParkPlayer</span>
             <span className="rounded-full bg-white border border-[#E7E2D8] px-2.5 py-0.5 text-xs font-semibold text-[#C2410C]">

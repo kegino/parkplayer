@@ -49,7 +49,7 @@ export function SiteHeader() {
             width={38}
             height={38}
             decoding="async"
-            className="size-9 rounded-xl object-contain"
+            className="size-9 rounded-xl object-contain transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">ParkPlayer</span>
           <span className="hidden sm:inline-flex items-center rounded-full bg-[#C2410C]/10 border border-[#C2410C]/25 px-2.5 py-0.5 text-[11px] font-semibold text-[#C2410C]">
