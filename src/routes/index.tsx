@@ -388,7 +388,7 @@ function Index() {
                   </h3>
                   <p className="mt-2 flex-1 text-sm text-[#4A5D52] line-clamp-2">{post.description}</p>
                   <div className="mt-4 flex items-center gap-2 text-xs text-[#5A6B60]">
-                    <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+                    <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
                     <span aria-hidden="true">•</span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="size-3" aria-hidden="true" /> {post.readTime}
